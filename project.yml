@@ -1,0 +1,23 @@
+name: SiadaICie
+options:
+  bundleIdPrefix: pl.siadaicie
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  SiadaICie:
+    type: application
+    platform: iOS
+    sources:
+      - App
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: SiadaICie test
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: pl.siadaicie.iostest
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
